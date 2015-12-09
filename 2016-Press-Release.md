@@ -1,5 +1,5 @@
 ## Concur Developer Center launches new tools to streamline app creation process 
-### Developers and partners can now start creating apps within a few hours instead of months.
+Developers and partners can now start creating apps within a few hours instead of months.
  
 **BELLEVUE, November 1, 2016** – Concur, Inc. (a wholly-owned subsidiary of SAP) today launched new Developer Center tools designed to streamline and accelerate the development process to create and deliver partner applications.
 
