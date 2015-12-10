@@ -23,12 +23,23 @@ To compliment our developer forums and further open the channels of communicatio
 
 
 ## Dev-Center OKRs 2016
-
+​
 OKR                                     | 2016-01-10
 ----------------------------------------|-------------
-**Objective: Release new Developer Center tools** |
+**Objective: App creation and Management** |
+Key Results: |
+Reduce Concur Sandbox creation resource time by ? |
+Reduce the time to create a new app (that doesn't require a Sandbox) by ? |
+App Certification Submission |
+Post Launch App Management |
 **Objective: Release configurable Sandbox** |
 Key Results: |
+Automated Sandbox configuration based on templates for expense, travel, invoice, or any combination |
 Ability to import dummy data |
 Automate sandbox configuration |
-**Objective: App creation and Management** |
+**Objective: Improve API and Product Documentation** |
+Key Results: |
+Not sure what results here should be, but maybe something like increased visits or decreased help questions... |
+**Objective: Release Developer Blog** |
+Key Results: |
+Again, not sure on how to measure this, but maybe page views or number of comments (if comments are allowed) |
