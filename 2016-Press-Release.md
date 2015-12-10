@@ -23,7 +23,7 @@ To compliment our developer forums and further open the channels of communicatio
 
 
 ## Dev-Center OKRs 2016
-​
+
 OKR                                     | 2016-01-10
 ----------------------------------------|-------------
 **Objective: App creation and Management** |
