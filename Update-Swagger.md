@@ -4,7 +4,7 @@ The old implementation was not properly formatted swagger and was tied t0o close
 
 ## How to update your Swagger
 
-1. Go to the [API Explorer](https://github.com/concur/developer.concur.com/tree/preview/api-explorer) on GitHub
+1. Go to the [API Explorer](https://github.com/concur/developer.concur.com/tree/preview/api-explorer) folder on GitHub
 2. Go to the respective version folder for the swagger you wish to update.
 3. Find the .json file you wish to update and make your change. **NOTE:** You must have a GitHub account. Don't have one? Create one. It's free!
 4. Save your changes/Make a pull request your changes. A pull request will be generated and a review of the changes will take place. If there are no issues, the changes will be merged to preview.
