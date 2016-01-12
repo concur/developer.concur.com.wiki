@@ -1,6 +1,6 @@
 # New Swagger Update Process
 
-The old implementation was not properly formatted swagger and was tied t0o closely to CTE where issues in CTE broke the implementation. Therefore, we needed to rebuild swagger and change the process in which we provide this interface to our internal and external developers and partners.
+The old implementation was not properly formatted swagger and was tied too closely to CTE where issues in CTE broke the implementation. Therefore, we needed to rebuild swagger and change the process in which we provide this interface to our internal and external developers and partners.
 
 ## How to update your Swagger
 
