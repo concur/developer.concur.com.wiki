@@ -28,3 +28,4 @@ This page will include information on the steps and process in deprecating an AP
 
 
 ## Notification and communication requirements
+**NOTE:** According to our agreements, the only notification required is to post deprecations in Concur release notes and/or post to a Website. Therefore, the following requirements are internal ones and not contractual ones. The goal is to over communicate.  
