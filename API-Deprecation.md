@@ -22,7 +22,6 @@ Active | Deprecated | Retired | Decommissioned
 
 
 # API Deprecation Process
-This page will include information on the steps and process in deprecating an API
 
 ## Requirements for deprecating an API
 There must be a **complete** replacement of the current API **or** a minimum of 90 days of inactivity. No new version should be released publicly if it's only partially completed or is missing methods or parameters from the previous version.
