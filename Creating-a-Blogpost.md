@@ -84,6 +84,6 @@ You can then reference it via the link {{ site.baseurl }}/blog/images/image.jpeg
 
 For example, if I had an image called 'logo.jpeg' I would place a copy of it in the /blog/images folder, then reference it in my markdown like so:
 
-<img src="{{ site.baseurl }}/blog/images/logo.jpeg">
+< img src="{{ site.baseurl }}/blog/images/logo.jpeg" >
 
 References on markdown syntax can be found [here](https://daringfireball.net/projects/markdown/syntax) and [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
