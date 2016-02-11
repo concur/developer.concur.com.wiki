@@ -78,4 +78,12 @@ Your name (or the name of the group you would like the post to be published unde
 
 After closing the YAML header, write the content of your post in markdown.
 
+Should you have any media to include in your post please place it in the /blog/images folder.
+
+You can then reference it via the link {{ site.baseurl }}/blog/images/image.jpeg.
+
+For example, if I had an image called 'logo.jpeg' I would place a copy of it in the /blog/images folder, then reference it in my markdown like so:
+
+<img src="{{ site.baseurl }}/blog/images/logo.jpeg">
+
 References on markdown syntax can be found [here](https://daringfireball.net/projects/markdown/syntax) and [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
