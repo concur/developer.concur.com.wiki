@@ -23,7 +23,7 @@ The very first thing in your file should be the YAML front matter. It should loo
 		- Tag-Two
 	references:
 		- url: /link-one
-    	          link: Name of Link One
+    	      link: Name of Link One
     	- url: /link-two
     	  link: Name of Linkn Two
     ---
