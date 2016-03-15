@@ -14,7 +14,7 @@ If I wrote a blog post entitled 'New Blogpost' on February 3rd, 2016 the title o
 
 The very first thing in your file should be the YAML front matter. It should look something like this:
 
-	--
+	---
 	layout: post
 	title: Title
 	date: YEAR-MONTH-DAY
@@ -26,7 +26,7 @@ The very first thing in your file should be the YAML front matter. It should loo
     	link: Name of Link One
     	- url: /link-two
     	link: Name of Linkn Two
-    --
+    ---
 	
 __Do include the -- wrapping your frontmatter.__
 
