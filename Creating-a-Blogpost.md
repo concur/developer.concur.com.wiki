@@ -28,7 +28,7 @@ The very first thing in your file should be the YAML front matter. It should loo
     	  link: Name of Linkn Two
     ---
 	
-__Do include the -- wrapping your frontmatter.__
+__Do include the --- wrapping your frontmatter.__
 
 Some other pointers regarding the above:
 
