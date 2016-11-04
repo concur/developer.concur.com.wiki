@@ -1,4 +1,4 @@
-### Creating a Blogpost for Developer.Concur.com
+### Creating a Blog post for Developer.Concur.com
 
 ##### Create your new post file and save it in the _posts/blog directory.
 
