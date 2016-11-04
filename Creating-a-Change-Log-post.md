@@ -1,5 +1,3 @@
-# Creating a Change Log post for developer.concur.com
-
 ## Create your new post file
 
 Create and save a new post file in the _posts/changelog directory. The naming scheme of the file is:
