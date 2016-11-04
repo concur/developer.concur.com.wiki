@@ -1,8 +1,6 @@
-### Creating a Blog post for Developer.Concur.com
+## Create your new post file
 
-##### Create your new post file and save it in the _posts/blog directory.
-
-The naming scheme of the file is:
+Create and save a new post file in the _posts/changelog directory. The naming scheme of the file is:
 
 	YEAR-MONTH-DAY-Title.markdown
 
@@ -10,7 +8,7 @@ If I wrote a blog post entitled 'New Blogpost' on February 3rd, 2016 the title o
 
 	2016-02-03-New-Blogpost.markdown
 
-##### Write the required YAML front matter.
+## Write the required YAML front matter.
 
 The very first thing in your file should be the YAML front matter. It should look something like this:
 
@@ -31,31 +29,29 @@ author: Your name
 ---
 ```
 	
-__Do include the --- wrapping your frontmatter.__
+The dashes (```---```) are required for wrapping your frontmatter.
 
-Some other pointers regarding the above:
-
-- __layout:__ 
+### Layout 
 
 Should always be 'post'.
 	
-- __title:__
+### Title
 
 The title of your post as you would like it to appear live.
 	
-- __date:__
+### Date
 
 Format example: 2016-02-03
 
-- __tags:__
+### Tags
 
-Please note that each - will be replaced with a space.
+Please note that each `-` will be replaced with a space.
 
-Also, this field __is case sensitive__ so please check the casing of previously used tags should you want your post to be appear in the same tag groups.
+Also, these fields __are case sensitive__ so please check the casing of previously used tags should you want your post to be appear in the same tag groups.
 
 For example, a tag called *'Business-travel'* will appear as *'Business travel'* and *'Business-Travel'* will appear as *'Business Travel'*.
 
-- __references:__
+### References
 	
 If you would like to include references in your post header, please include them here.
 	
@@ -75,11 +71,11 @@ They will appear in the header, before the main content of your post like so:
 		- Expense Attendees
 		- Travel Request Validation		
 
-- __author:__ 
+### Author
 
 Your name (or the name of the group you would like the post to be published under) as you would like it to appear live.
 
-##### Write the content of your blog post in markdown.
+## Write the content of your blog post in markdown.
 
 After closing the YAML header, write the content of your post in markdown.
 
