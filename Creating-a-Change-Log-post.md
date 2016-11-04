@@ -81,7 +81,7 @@ Your name (or the name of the group you would like the post to be published unde
 
 The category `changelog` should be present on all Change Log posts. This will add the post only to the Change Log, and not the Blog.
 
-## Write the content of your blog post in markdown.
+## Write the content of your Change Log post in markdown.
 
 After closing the YAML header, write the content of your post in markdown.
 
