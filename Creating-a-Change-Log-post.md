@@ -1,6 +1,6 @@
 ## Create your new post file
 
-Create and save a new post file in the _posts/changelog directory. The naming scheme of the file is:
+Create and save a new post file in the changelog/_posts directory. The naming scheme of the file is:
 
 	YEAR-MONTH-DAY-Title.markdown
 
@@ -26,8 +26,6 @@ references:
 	- url: /link-two
 	  link: Name of Link Two
 author: Your name
-categories:
-	- changelog
 ---
 ```
 	
@@ -76,10 +74,6 @@ They will appear in the header, before the main content of your post like so:
 #### Author
 
 Your name (or the name of the group you would like the post to be published under) as you would like it to appear live.
-
-#### Categories
-
-The category `changelog` should be present on all Change Log posts. This will add the post only to the Change Log, and not the Blog.
 
 ## Write the content of your Change Log post in markdown.
 
