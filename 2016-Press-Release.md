@@ -1,1 +1,0 @@
-Press release and OKRs have been moved to https://github.com/concur/platform/tree/master/FY16/DevCenter
