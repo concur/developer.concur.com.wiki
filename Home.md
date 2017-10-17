@@ -5,6 +5,7 @@
 * [Creating a Blog Post](https://github.com/concur/developer.concur.com/wiki/Creating-a-Blog-post)
 * [Creating a Change Log Post](https://github.com/concur/developer.concur.com/wiki/Creating-a-Change-Log-post)
 * [Adding Page Redirects](https://github.com/concur/developer.concur.com/wiki/Adding-Redirects)
+* [How to Deprecate an API](https://github.com/concur/developer.concur.com/wiki/How-to-Deprecate-an-API)
 
 ## For dev contributors to Developer Center
 
