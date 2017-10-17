@@ -1,1 +1,12 @@
-Welcome to the developer.concur.com wiki!
+## For content contributors to Developer Center
+
+* [Updating a Page](https://github.com/concur/developer.concur.com/wiki/How-to-update-a-page)
+* [Creating an API Reference Page](https://github.com/concur/developer.concur.com/wiki/Creating-an-API-Reference-page)
+* [Creating a Blog Post](https://github.com/concur/developer.concur.com/wiki/Creating-a-Blog-post)
+* [Creating a Change Log Post](https://github.com/concur/developer.concur.com/wiki/Creating-a-Change-Log-post)
+* [Adding Page Redirects](https://github.com/concur/developer.concur.com/wiki/Adding-Redirects)
+
+## For dev contributors to Developer Center
+
+* [Developer Setup](https://github.com/concur/developer.concur.com/wiki/Developer-Setup)
+* [Application Management UI](https://github.com/concur/developer.concur.com/wiki/Application-Management-UI)
