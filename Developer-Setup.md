@@ -2,7 +2,7 @@
 
 To run Developer Center, ensure you have the following dependencies installed in your developer environment:
 
-* Ruby (2.2.2)
+* Ruby (2.2.5)
 * Node (6.11.4)
 * Npm (3.10.10)
 
