@@ -3,7 +3,7 @@
 To run Developer Center, ensure you have the following dependencies installed in your developer environment:
 
 * Ruby (2.2.5)
-* Node (6.11.4)
+* Node (6.11.3)
 * Npm (3.10.10)
 
 Additionally, you'll want to set an environment variable for the Dev Center forms handler URL, which will typically be on `localhost:3000`.
