@@ -18,13 +18,13 @@ layout: post
 title: Title
 date: YEAR-MONTH-DAY
 tags:
-	- Tag
-	- Tag-Two
+    - Tag
+    - Tag-Two
 references:
-	- url: /link-one
-	  link: Name of Link One
-	- url: /link-two
-	  link: Name of Link Two
+    - url: /link-one
+      link: Name of Link One
+    - url: /link-two
+      link: Name of Link Two
 author: Your name
 ---
 ```
@@ -59,10 +59,10 @@ Format example:
 
 ```yml
 references:	
-	- url: /api-reference/expense/attendees/index.html
-	  link: Expense Attendees
-	- url: /api-reference/callouts/request-validation.html
-	  link: Travel Request Validation
+    - url: /api-reference/expense/attendees/index.html
+      link: Expense Attendees
+    - url: /api-reference/callouts/request-validation.html
+      link: Travel Request Validation
 ```
 
 They will appear in the header, before the main content of your post like so:
