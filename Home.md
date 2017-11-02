@@ -1,7 +1,7 @@
 ## For content contributors to Developer Center
 
 ### New APIs
-* [Creating an API Reference Page](https://github.com/concur/developer.concur.com/wiki/Creating-an-API-Reference-page)
+* [Creating API Reference Pages](https://github.com/concur/developer.concur.com/wiki/Creating-API-Reference-pages)
 
 ### Existing Reference Page Changes
 * [Updating a Page](https://github.com/concur/developer.concur.com/wiki/How-to-update-a-page)
