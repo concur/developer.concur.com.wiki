@@ -51,5 +51,9 @@ TBD
 * All links to other pages should use relative links. Example:
 
     ```html
+    <!-- Good -->
     <a href="/api-reference/authentication/apidoc.html">Authentication Docs</a>
+
+    <!-- Bad, because the base path may change, depending on the environment -->
+    <a href="https://developer.concur.com/api-reference/authentication/apidoc.html">Authentication Docs</a>
     ```
