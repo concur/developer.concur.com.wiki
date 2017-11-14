@@ -4,7 +4,7 @@
 
 New API reference pages go through the following process.
 
-1. Internal partner creates an issue on the Dev Center repo: https://github.com/concur/developer.concur.com and engages with the Developer Center team.
+1. Internal partner creates an issue and engages with the Developer Center team.
 2. Internal partner creates the reference pages and creates a pull-request.
 3. Reference pages are reviewed by the Developer Center team.
 4. Pages are deployed to <https://preview.developer.concur.com/>. Here, they can only be viewed by obtaining a direct link to the page, and they will not be available on the API reference sidebar. This is to facilitate internal partners who want to show their documentation to a limited number of customers. **NOTE:** These pages will be deployed to <https://developer.concur.com> on at least a weekly basis.
