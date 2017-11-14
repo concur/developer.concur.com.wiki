@@ -44,7 +44,7 @@ TBD
     * Request/response headers
     * Data schemas
     * cURL examples
-    * HTTP codes and/or additional data
+    * HTTP response codes and/or additional data
   * Examples
     * [Authentication](https://developer.concur.com/api-reference/authentication/getting-started.html)
     * [Receipts](https://developer.concur.com/api-reference/receipts/get-started.html)
