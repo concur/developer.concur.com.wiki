@@ -9,7 +9,7 @@ New API reference pages go through the following process.
 3. Reference pages are reviewed by the Developer Center team.
 4. Pages are deployed to <https://preview.developer.concur.com/>. Here, they can only be viewed by obtaining a direct link to the page, and they will not be available on the API reference sidebar. This is to facilitate internal partners who want to show their documentation to a limited number of customers. **NOTE:** These pages will be deployed to <https://developer.concur.com> on at least a weekly basis.
 5. Launch activity work should kick off once documentation is available (but not visible).  If you have not worked with the Partner Enablement team on preparing the business for your new APIs, NOW is the time to do so.  
-6. Once pages are ready to be publicly available to all, internal partner creates an issue to add pages to the API reference sidebar.
+6. Once pages are ready to be publicly available to all, internal partner creates an issue to add pages to the API reference sidebar.  **NOTE:** Step 5 must be completed before step 6 can happen.
 
 ### Creating API Reference Pages
 
