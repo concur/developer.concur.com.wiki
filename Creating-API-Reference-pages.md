@@ -1,5 +1,16 @@
 ## Overview
 
+### External-facing API Requirements
+
+If this is your first endpoint that you will be exposing to external partners, there are some required pre-requisites that you should be aware of.
+
+1. Needs to support Concur's new OAuth2 and Java Web Tokens (jwts). 
+2. Must support Company level jwt tokens in addition to end user jwt tokens. 
+3. If it is a new endpoint, make sure it is registered with our gateway:  https://github.concur.com/core/api-gateway/wiki/registering-your-service  
+4. If new scopes are needed for your service, make sure to get the new scopes registered:  https://github.concur.com/core/scopes/wiki   
+5. If needed, define throttling limits with the gateway team.
+ 
+
 ### Process
 
 New API reference pages go through the following process.
