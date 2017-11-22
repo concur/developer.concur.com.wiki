@@ -9,7 +9,7 @@ If this is your first endpoint that you will be exposing to external partners, t
 3. If it is a new endpoint, make sure it is registered with our gateway:  https://github.concur.com/core/api-gateway/wiki/registering-your-service  
 4. If new scopes are needed for your service, make sure to get the new scopes registered:  https://github.concur.com/core/scopes/wiki   
 5. If needed, define throttling limits with the gateway team.
-6. Should be a "v4" endpoint, to distinguish it from older v3, v2, and v1 APIs.
+6. Should be a "v4" endpoint, to distinguish it from older v3, v2, and v1 APIs.  An example from our v4 Receipts API:  https://us.api.concursolutions.com/receipts/v4/users/{USER ID FROM YOUR ID TOKEN}
  
 
 ### Process
