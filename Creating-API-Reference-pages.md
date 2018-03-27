@@ -16,28 +16,26 @@ If this is your first endpoint that you will be exposing to external partners, t
 
 New API reference pages go through the following process.
 
-1. Product Manager/Product Owner creates an issue and engages with the Developer Center team.
-2. Product Manager/Product Owner creates the reference pages and creates a pull-request.
-3. Reference pages are reviewed by the Developer Center team.
-4. Pages are deployed to <https://preview.developer.concur.com/>. Here, they can only be viewed by obtaining a direct link to the page, and they will not be available on the API reference sidebar. This is to facilitate internal partners who want to show their documentation to a limited number of customers. **NOTE:** These pages will be deployed to <https://developer.concur.com> on at least a weekly basis.
-5. For the preview period, the direct link you send to any document reviewers should be to the Getting Started document for your API.  If you have multiple documents, still only share the link to the Getting Started doc, but add links at the top of the Getting Started document that reviewers can click on to be taken to the other related documents.  Here is an example for an unreleased Profile API:  https://preview.developer.concur.com/api-reference/profile-beta/gettingStarted.html with links at the top to Company and User pages.
-6. Launch activity work should kick off once documentation is available (but not visible).  If you have not worked with the Partner Enablement team on preparing the business for your new APIs, NOW is the time to do so.  
-7. Once pages are ready to be publicly available to all, internal partner creates an issue to add pages to the API reference sidebar.  **NOTE:** Step 5 must be completed before step 6 can happen.
+1. Product Manager/Product Owner creates the reference pages and creates a pull-request.
+2. Reference pages are reviewed by the Developer Center team.
+3. Pages are deployed to <https://preview.developer.concur.com/>. Here, they can only be viewed by obtaining a direct link to the page, and they will not be available on the API reference sidebar. This is to facilitate internal partners who want to show their documentation to a limited number of customers. **NOTE:** These pages will be deployed to <https://developer.concur.com> on at least a weekly basis.
+4. For the preview period, the direct link you send to any document reviewers should be to the Getting Started document for your API.  If you have multiple documents, still only share the link to the Getting Started doc, but add links at the top of the Getting Started document that reviewers can click on to be taken to the other related documents.  Here is an example for an unreleased Profile API:  https://preview.developer.concur.com/api-reference/profile-beta/gettingStarted.html with links at the top to Company and User pages.
+5. Launch activity work should kick off once documentation is available (but not visible).  If you have not worked with the Partner Enablement team on preparing the business for your new APIs, NOW is the time to do so.  
+6. Once pages are ready to be publicly available to all, internal partner creates an issue to [add pages to the API reference sidebar](#add-pages-to-sidebar).  **NOTE:** Step 4 must be completed before step 5 can happen.
 
 ### Creating API Reference Pages
 
 Creating API reference pages can be done by following this workflow:
 
-1. Engage with the Developer Center team by [creating a new issue](https://github.com/concur/developer.concur.com/issues/new) and describe the pages you want to add.
-2. Create your API reference pages using Markdown. We **require** the use of the templates below for all new APIs. We also recommend that you keep a copy of your documentation until you are ready to add the pages to Developer Center.
+1. Create your API reference pages using Markdown. We **require** the use of the templates below for all new APIs. We also recommend that you keep a copy of your documentation until you are ready to add the pages to Developer Center.
     * Markdown resources
       * [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
       * [In-browser Markdown editor](https://jbt.github.io/markdown-editor)
-3. Fork the [developer.concur.com](https://github.com/concur/developer.concur.com) repo
+2. Fork the [developer.concur.com](https://github.com/concur/developer.concur.com) repo
     * [How to Fork a repo](https://help.github.com/articles/fork-a-repo/)
-4. **In your fork**, add a new folder under `api-reference` for your API reference pages
-5. Create a pull request to the main [developer.concur.com](https://github.com/concur/developer.concur.com) repo
-6. Undergo review
+3. **In your fork**, add a new folder under `api-reference` for your API reference pages
+4. Create a pull request to the main [developer.concur.com](https://github.com/concur/developer.concur.com) repo
+5. Undergo review
 
 As part of your review, we will provide feedback and discuss when pages should be added to the API reference sidebar (as shown on the left [here](https://developer.concur.com/api-reference/)).
 
@@ -46,6 +44,10 @@ As part of your review, we will provide feedback and discuss when pages should b
 ### API Reference Templates
 
 TBD
+
+In the meantime, please use these examples:
+* [Authentication](https://developer.concur.com/api-reference/authentication/getting-started.html)
+* [Receipts](https://developer.concur.com/api-reference/receipts/get-started.html)
 
 ### API Reference Page Guidelines
 
@@ -70,4 +72,24 @@ TBD
 
     <!-- Bad, because the base path may change, depending on the environment -->
     <a href="https://developer.concur.com/api-reference/authentication/apidoc.html">Authentication Docs</a>
+    ```
+
+### Add Pages to Sidebar
+
+When your documentation is deemed by our team and your team as ready to expose, add your pages to the API Reference sidebar.
+
+* Open the API Reference sidebar YAML in Github
+  * https://github.com/concur/developer.concur.com/blob/preview/src/_data/sidebars/api-reference.yml
+* In the top-right corner of the file, click Edit
+  * If your reference section already exists, add a new title/url entry under the `children` section for your API.
+  * If adding a new reference section, add a new title/url entry for your set of pages, then a children entry containing all new pages.
+  * Example:
+    ```yaml
+    - title: Authentication
+      url: ''
+      children:
+        - title: Getting Started
+          url: /api-reference/authentication/getting-started.html
+        - title: Authentication
+          url: /api-reference/authentication/apidoc.html
     ```
