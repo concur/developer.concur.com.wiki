@@ -17,4 +17,3 @@
 ## For dev contributors to Developer Center
 
 * [Developer Setup](https://github.com/concur/developer.concur.com/wiki/Developer-Setup)
-* [Application Management UI](https://github.com/concur/developer.concur.com/wiki/Application-Management-UI)
